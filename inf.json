@@ -1,0 +1,10 @@
+{
+  "name": "kshelladdon klaunchpad",
+  "author": "kriaiss",
+  "version": "1.0.0",
+  "description": "macos app launcher and search tab for kshell",
+  "dependencies": [
+    "pyobjc-framework-cocoa",
+    "pyqt6"
+  ]
+}
