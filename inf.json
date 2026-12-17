@@ -1,10 +1,19 @@
 {
   "name": "kshelladdon klaunchpad",
   "author": "kriaiss",
-  "version": "1.0.0",
-  "description": "macos app launcher and search tab for kshell",
-  "dependencies": [
-    "pyobjc-framework-cocoa",
-    "pyqt6"
+  "version": "1.1.0",
+  "ktools_version": "2.0.0",
+  "description": "list and 5-column grid macos application launcher tab for kshell",
+  "readme": "keyboard-driven macos application launcher tab inside `kshell` with list and grid views.\n\n**highlights:**\n- **automatic app list**: scans installed macos applications and refreshes automatically when apps are added or removed\n- **list & 5-column grid (`☰` / `⊞`)**: switch smoothly between list view and a 5-column icon grid\n- **filter & launch**: search apps as you type, move with arrow keys, and press `return` to launch\n\n**requires:** `kshell` · **dependencies:** none",
+  "preview": "klaunchpad_dark.png",
+  "screenshots": [
+    "klaunchpad_dark.png",
+    "klaunchpad_light.png",
+    "klaunchpad_grid_dark.png",
+    "klaunchpad_grid_light.png"
+  ],
+  "dependencies": [],
+  "preserve": [
+    "klaunchpad.json"
   ]
 }
